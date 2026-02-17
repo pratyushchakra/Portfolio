@@ -1,0 +1,36 @@
+{
+  "name": "pr-describer",
+  "version": "1.0.0",
+  "description": "AI-powered PR description generator - CLI and webhook",
+  "main": "core/engine.js",
+  "bin": {
+    "pr-describe": "./cli/index.js",
+    "pr-describe-install": "./cli/install-hook.js"
+  },
+  "scripts": {
+    "cli": "node cli/index.js",
+    "webhook": "node webhook/server.js",
+    "install-hook": "node cli/install-hook.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "git",
+    "pull-request",
+    "ai",
+    "openai",
+    "description",
+    "automation",
+    "github",
+    "gitlab"
+  ],
+  "author": "Pratyush Chakra",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^4.18.2",
+    "openai": "^4.20.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
